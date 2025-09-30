@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b7a9cad40ed614ca948174ce7f04f7, type: 3}
+  m_Name: ITEM_BOOK_OF_POWER
+  m_EditorClassIdentifier: 
+  categories:
+  - {fileID: 11400000, guid: 25b386fda5aacfb44b155533c26310b1, type: 2}
+  id: 15
+  icon: {fileID: 21300000, guid: bbc07a097e919ff46bd6dd4898a405f2, type: 3}
+  codeName: BOOK_OF_POWER
+  displayName: "\uD798\uC758 \uC11C"
+  description: "\uAC15\uB825\uD55C \uD798\uC774 \uB290\uAEF4\uC9C0\uB294 \uCC45\uC785\uB2C8\uB2E4."
+  maxStack: 1
+  isDeletable: 0
+  isAllowLevelExceedDatas: 0
+  maxLevel: 1
+  itemDatas:
+  - level: 1
+    rarity: {fileID: 11400000, guid: e582998c2c509764c85e34057b55a469, type: 2}
+    gameObjectLoader:
+      path: 0
+      asset: {fileID: 0}
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    levelUpCosts: []
+    customData:
+      rid: -2
+    isUseable: 0
+    needStackToUse: 0
+    isConsumable: 0
+    useAnimationParameter: 
+    useConditions: []
+    useActions: []
+    isEquipable: 1
+    equipmentCategory: {fileID: 11400000, guid: 0ed4f6cdb54941f40b43fb424030bb47, type: 2}
+    equipConditions: []
+    equipBonusStats:
+    - applyType: 0
+      stat: {fileID: 11400000, guid: 4aa1d550ac6a34f489f9f1c9777d6966, type: 2}
+      baseValue: 1000
+      bonusValuePerLevel: 0
+      isRandomValueToInt: 1
+      minRandomValue: 0
+      maxRandomValue: 0
+    equipActions: []
+    isSellable: 0
+    price:
+      rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

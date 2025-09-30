@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8234a84061723d5468ba12f34462cf4e, type: 3}
+  m_Name: RECIPE_GOLDEN_BOW_LV1_1
+  m_EditorClassIdentifier: 
+  categories:
+  - {fileID: 11400000, guid: 38727189decc7ef4692b68bdbb010e4d, type: 2}
+  id: 6
+  icon: {fileID: 21300000, guid: 7841aaf1a8c80fa4a9eac2882dbb52f0, type: 3}
+  codeName: GOLDEN_BOW_LV1_1
+  displayName: "\uAE08 \uD65C"
+  description: 
+  resultSelector:
+    item: {fileID: 11400000, guid: ad3b0597677c6d144876a8233e17cd9b, type: 2}
+    level: 1
+    stack: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 823bbf3862310fc438a078ef008e996e, type: 2}
+    level: 1
+    stack: 1
+  - item: {fileID: 11400000, guid: 2eae871a785ac5b4ba5def6c39294926, type: 2}
+    level: 1
+    stack: 1

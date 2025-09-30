@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8fc3d7eeb47862478124e6bd5cdcaf7, type: 3}
+  m_Name: DROPTABLE_ENEMY_TABLE
+  m_EditorClassIdentifier: 
+  categories: []
+  id: 2
+  icon: {fileID: 0}
+  codeName: ENEMY_TABLE
+  displayName: 
+  description: 
+  selectMethod: 1
+  items:
+  - probability: 1
+    maxAmount: 300
+    minAmount: 200
+    value:
+      rid: 2731172135333789697
+  - probability: 1
+    maxAmount: 1
+    minAmount: 1
+    value:
+      rid: 2731172135333789699
+  - probability: 1
+    maxAmount: 1
+    minAmount: 1
+    value:
+      rid: 2731172135333789700
+  - probability: 1
+    maxAmount: 1
+    minAmount: 1
+    value:
+      rid: 9214935676835856453
+  references:
+    version: 2
+    RefIds:
+    - rid: 2731172135333789697
+      type: {class: CurrencyContainerValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueContainer:
+          item: {fileID: 11400000, guid: e04070e719113b9428d56b648c9a1a8a, type: 2}
+          amount: 1
+    - rid: 2731172135333789699
+      type: {class: ItemSelectorValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueSelector:
+          item: {fileID: 11400000, guid: 7bff45f90505e194486fb02bac952079, type: 2}
+          level: 1
+          stack: 1
+    - rid: 2731172135333789700
+      type: {class: ItemSelectorValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueSelector:
+          item: {fileID: 11400000, guid: a753d3f5bcbeea945b6a37b5d3f432c8, type: 2}
+          level: 1
+          stack: 1
+    - rid: 9214935676835856453
+      type: {class: ItemSelectorValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueSelector:
+          item: {fileID: 11400000, guid: 823bbf3862310fc438a078ef008e996e, type: 2}
+          level: 1
+          stack: 1

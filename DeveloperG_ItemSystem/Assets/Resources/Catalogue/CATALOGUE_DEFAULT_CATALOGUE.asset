@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91acd5a038d7ae24d90631762b51b310, type: 3}
+  m_Name: CATALOGUE_DEFAULT_CATALOGUE
+  m_EditorClassIdentifier: 
+  categories: []
+  id: 0
+  icon: {fileID: 0}
+  codeName: DEFAULT_CATALOGUE
+  displayName: 
+  description: 
+  merchandises:
+  - maxStock: 99
+    price:
+      rid: 9214935939102278268
+    itemSelector:
+      item: {fileID: 11400000, guid: c2a7ab796033b8b4c9536850b618309c, type: 2}
+      level: 1
+      stack: 1
+  - maxStock: 0
+    price:
+      rid: 9214935939102278269
+    itemSelector:
+      item: {fileID: 11400000, guid: ea465fea7b7560246a236a2d1cc669ca, type: 2}
+      level: 1
+      stack: 1
+  - maxStock: 0
+    price:
+      rid: 9214935939102278271
+    itemSelector:
+      item: {fileID: 11400000, guid: e7f0121980a5fc24fa40d6ac587b06d7, type: 2}
+      level: 1
+      stack: 1
+  - maxStock: 1
+    price:
+      rid: 9214935939102278272
+    itemSelector:
+      item: {fileID: 11400000, guid: 1b83fd6280e7e744aad77935999bbd0b, type: 2}
+      level: 1
+      stack: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: 9214935939102278268
+      type: {class: CurrencyCost, ns: , asm: Assembly-CSharp}
+      data:
+        currencyContainer:
+          item: {fileID: 11400000, guid: e04070e719113b9428d56b648c9a1a8a, type: 2}
+          amount: 50
+    - rid: 9214935939102278269
+      type: {class: CurrencyCost, ns: , asm: Assembly-CSharp}
+      data:
+        currencyContainer:
+          item: {fileID: 11400000, guid: e04070e719113b9428d56b648c9a1a8a, type: 2}
+          amount: 1
+    - rid: 9214935939102278271
+      type: {class: CurrencyCost, ns: , asm: Assembly-CSharp}
+      data:
+        currencyContainer:
+          item: {fileID: 11400000, guid: e04070e719113b9428d56b648c9a1a8a, type: 2}
+          amount: 5
+    - rid: 9214935939102278272
+      type: {class: CurrencyCost, ns: , asm: Assembly-CSharp}
+      data:
+        currencyContainer:
+          item: {fileID: 11400000, guid: e04070e719113b9428d56b648c9a1a8a, type: 2}
+          amount: 100

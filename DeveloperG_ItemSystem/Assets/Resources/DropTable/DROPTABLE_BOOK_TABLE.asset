@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8fc3d7eeb47862478124e6bd5cdcaf7, type: 3}
+  m_Name: DROPTABLE_BOOK_TABLE
+  m_EditorClassIdentifier: 
+  categories: []
+  id: 1
+  icon: {fileID: 0}
+  codeName: BOOK_TABLE
+  displayName: 
+  description: 
+  selectMethod: 1
+  items:
+  - probability: 1
+    maxAmount: 1
+    minAmount: 1
+    value:
+      rid: 2731172103684882498
+  - probability: 1
+    maxAmount: 1
+    minAmount: 1
+    value:
+      rid: 2731172103684882499
+  references:
+    version: 2
+    RefIds:
+    - rid: 2731172103684882498
+      type: {class: ItemSelectorValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueSelector:
+          item: {fileID: 11400000, guid: f4e9861ef14c3d144b29b27e1c3c6004, type: 2}
+          level: 1
+          stack: 1
+    - rid: 2731172103684882499
+      type: {class: ItemSelectorValue, ns: , asm: Assembly-CSharp}
+      data:
+        valueSelector:
+          item: {fileID: 11400000, guid: fbfaeeb6686cc094588031f7c3936ca0, type: 2}
+          level: 1
+          stack: 1

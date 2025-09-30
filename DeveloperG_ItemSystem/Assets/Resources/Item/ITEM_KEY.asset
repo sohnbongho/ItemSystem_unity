@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84b7a9cad40ed614ca948174ce7f04f7, type: 3}
+  m_Name: ITEM_KEY
+  m_EditorClassIdentifier: 
+  categories:
+  - {fileID: 11400000, guid: 7565dd45166f517438bbdcdcb1072235, type: 2}
+  id: 17
+  icon: {fileID: 21300000, guid: 6d4ca54985b623a43a7439d7762c6f18, type: 3}
+  codeName: KEY
+  displayName: "\uC5F4\uC1E0"
+  description: "\uC7A0\uACA8\uC788\uB294 \uBB38\uC744 \uC5F4 \uC218 \uC788\uB294
+    \uC5F4\uC1E0\uCC98\uB7FC \uBCF4\uC785\uB2C8\uB2E4."
+  maxStack: 1
+  isDeletable: 0
+  isAllowLevelExceedDatas: 0
+  maxLevel: 1
+  itemDatas:
+  - level: 1
+    rarity: {fileID: 11400000, guid: 6f31d5b85b7d960478b4af5762e027b9, type: 2}
+    gameObjectLoader:
+      path: 0
+      asset: {fileID: 0}
+      assetReference:
+        m_AssetGUID: 
+        m_SubObjectName: 
+        m_SubObjectType: 
+        m_SubObjectGUID: 
+        m_EditorAssetChanged: 0
+    levelUpCosts: []
+    customData:
+      rid: -2
+    isUseable: 0
+    needStackToUse: 0
+    isConsumable: 0
+    useAnimationParameter: 
+    useConditions: []
+    useActions: []
+    isEquipable: 0
+    equipmentCategory: {fileID: 0}
+    equipConditions: []
+    equipBonusStats: []
+    equipActions: []
+    isSellable: 0
+    price:
+      rid: -2
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

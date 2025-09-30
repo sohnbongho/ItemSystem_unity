@@ -1,0 +1,1 @@
+public enum BonusStatApplyType { Add, Set }

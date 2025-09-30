@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Entity Melee Animator
+  m_Controller: {fileID: 9100000, guid: d3f201fbeb64cf74e9798aa57485af7b, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 9080d63bc7f043442a2d3b30b5cc717d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d6f552d2b5697524abf8faa311f5a2e2, type: 2}
